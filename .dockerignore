@@ -1,0 +1,12 @@
+# .gitignore style dockerignore
+*
+!requirements.txt
+!Dockerfile
+!safeops/
+!safeops/**
+!tests/
+!tests/**
+!evaluation/
+!evaluation/**
+**/__pycache__/
+**/*.pyc

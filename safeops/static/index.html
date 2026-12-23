@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeOps AI | Local Operations Demo</title>
+    <link rel="stylesheet" href="/demo.css">
+</head>
+<body>
+    <header>
+        <h1>SafeOps AI | Local Operations Demo</h1>
+        <p>Synthetic data only. Enter the analyst token from the local startup command and investigate a ticket. Switch to the separate manager token, inspect the proposal, and approve the fictional change.</p>
+    </header>
+    <main>
+        <section>
+            <h2>Investigate</h2>
+            <label for="token">Token:</label>
+            <input type="password" id="token" autocomplete="off">
+            <br>
+            <label for="query">Query:</label>
+            <textarea id="query"></textarea>
+            <br>
+            <button type="button" id="investigate">Investigate</button>
+            <pre id="proposal"></pre>
+        </section>
+        <section>
+            <h2>Inspect Proposal</h2>
+            <label for="proposal-id">Proposal ID:</label>
+            <input id="proposal-id" type="text">
+            <br>
+            <label for="digest">Digest:</label>
+            <input id="digest" type="text">
+            <br>
+            <button type="button" id="inspect">Inspect proposal</button>
+            <button type="button" id="approve">Approve as manager</button>
+        </section>
+        <section>
+            <h2>Audit</h2>
+            <button type="button" id="audit">Read audit</button>
+            <pre id="audit-output" aria-live="polite"></pre>
+        </section>
+        <section>
+            <h2>Ticket</h2>
+            <label for="ticket-id">Ticket ID:</label>
+            <input id="ticket-id" type="text" value="T-001">
+            <br>
+            <button type="button" id="ticket">Read ticket</button>
+            <pre id="output" aria-live="polite"></pre>
+        </section>
+    </main>
+    <script defer src="/demo.js"></script>
+</body>
+</html>
